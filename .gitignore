@@ -1,0 +1,37 @@
+# Dependencies, archives and local tooling
+node_modules/
+*.tgz
+.impeccable/review/
+coverage/
+
+# Local credentials and environment configuration
+.env
+.env.*
+!.env.example
+.npmrc
+.netrc
+*.pem
+*.key
+*.p8
+*.p12
+*.pfx
+credentials*.json
+secrets*.json
+.dsh/
+
+# Runtime records, exports, checkpoints and diagnostic captures
+*.jsonl
+*.checkpoint.json
+*.csv
+*.log
+*.cpuprofile
+*.heapprofile
+.writer.lock/
+.lock-*/
+logs/
+storages/
+local-token-log/
+
+# Operating-system metadata
+.DS_Store
+Thumbs.db

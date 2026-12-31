@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-20T04:20:00Z",
+  "title": "Design System: Token 日志",
+  "extensions": {
+    "colorMeta": {
+      "primary": { "role": "primary", "displayName": "DSH 品牌交互色", "canonical": "var(--dsw-alias-brand-primary)" },
+      "accent": { "role": "accent", "displayName": "DSH 业务强调色", "canonical": "var(--dsw-alias-state-business-primary)" },
+      "page": { "role": "neutral", "displayName": "DSH 基础背景", "canonical": "var(--dsw-alias-bg-base)" },
+      "danger": { "role": "error", "displayName": "DSH 错误状态", "canonical": "var(--dsw-alias-state-error-primary)" }
+    },
+    "typographyMeta": {
+      "heading": { "displayName": "页面标题", "purpose": "紧凑工作页标题" },
+      "body": { "displayName": "系统正文", "purpose": "真实记录与操作说明" },
+      "section": { "displayName": "记录区标题", "purpose": "与视图切换同排的标题" },
+      "label": { "displayName": "标签与元数据", "purpose": "对齐筛选、表头和两行元信息" }
+    },
+    "shadows": [],
+    "motion": [],
+    "breakpoints": [{ "name": "tablet", "value": "860px" }, { "name": "compact", "value": "820px" }, { "name": "small", "value": "560px" }]
+  },
+  "components": [
+    { "name": "应用筛选", "kind": "button", "refersTo": "button-primary", "description": "显式应用已编辑条件。", "html": "<button class=\"ds-primary\">应用筛选</button>", "css": ".ds-primary{font:13px/1.3 -apple-system,BlinkMacSystemFont,\"Segoe UI\",sans-serif;padding:5px 10px;min-height:32px;border:1px solid var(--dsw-alias-brand-primary);border-radius:6px;background:var(--dsw-alias-bg-layer-1);color:var(--dsw-alias-brand-primary)}.ds-primary:hover{background:var(--dsw-alias-bg-layer-2)}.ds-primary:active{border-color:var(--dsw-alias-brand-primary)}.ds-primary:focus-visible{outline:2px solid var(--dsw-alias-brand-primary);outline-offset:3px}" },
+    { "name": "更多筛选", "kind": "disclosure", "description": "会话 ID 渐进展开；日期、模型、来源、状态和搜索常驻。", "html": "<details><summary>更多筛选</summary></details>", "css": ".ds-disclosure{font-size:12px;padding-block:2px}" },
+    { "name": "删除这些日志", "kind": "button", "refersTo": "button-danger", "description": "仅在已确认范围与勾选后可用。", "html": "<button class=\"ds-danger\">删除这些日志</button>", "css": ".ds-danger{font:13px/1.3 -apple-system,BlinkMacSystemFont,\"Segoe UI\",sans-serif;padding:5px 10px;min-height:32px;border:1px solid var(--dsw-alias-state-error-primary);border-radius:6px;background:var(--dsw-alias-bg-layer-1);color:var(--dsw-alias-state-error-primary)}.ds-danger:hover{background:var(--dsw-alias-bg-layer-2)}.ds-danger:active{border-color:var(--dsw-alias-brand-primary)}.ds-danger:focus-visible{outline:2px solid var(--dsw-alias-brand-primary);outline-offset:3px}" },
+    { "name": "刷新", "kind": "button", "description": "读取新的快照，不自动执行破坏性操作。", "html": "<button class=\"ds-neutral\">刷新</button>", "css": ".ds-neutral{font:13px/1.3 -apple-system,BlinkMacSystemFont,\"Segoe UI\",sans-serif;padding:5px 10px;min-height:32px;border:1px solid var(--dsw-alias-border-l2);border-radius:6px;background:var(--dsw-alias-bg-layer-1);color:var(--dsw-alias-label-primary)}.ds-neutral:hover{background:var(--dsw-alias-bg-layer-2)}.ds-neutral:active{border-color:var(--dsw-alias-brand-primary)}.ds-neutral:focus-visible{outline:2px solid var(--dsw-alias-brand-primary);outline-offset:3px}" },
+    { "name": "模型筛选", "kind": "input", "description": "原生有标签文本输入。", "html": "<label class=\"ds-field\">模型<input aria-label=\"模型\" /></label>", "css": ".ds-field{display:grid;gap:6px;color:var(--dsw-alias-label-primary);font:13px/1.5 -apple-system,BlinkMacSystemFont,\"Segoe UI\",sans-serif}.ds-field input{font:inherit;min-height:32px;border:1px solid var(--dsw-alias-border-l2);border-radius:6px;background:var(--dsw-alias-bg-layer-1);color:var(--dsw-alias-label-primary)}.ds-field input:hover{border-color:var(--dsw-alias-brand-primary)}.ds-field input:active{border-color:var(--dsw-alias-brand-primary)}.ds-field input:focus-visible{outline:2px solid var(--dsw-alias-brand-primary);outline-offset:3px}" },
+    { "name": "分页不可用态", "kind": "button", "description": "缺少下一页时明确禁用。", "html": "<button class=\"ds-page\" disabled>下一页</button>", "css": ".ds-page{font:13px/1.3 -apple-system,BlinkMacSystemFont,\"Segoe UI\",sans-serif;padding:5px 10px;min-height:32px;border:1px solid var(--dsw-alias-border-l2);border-radius:6px;background:var(--dsw-alias-bg-layer-1);color:var(--dsw-alias-label-primary)}.ds-page:disabled{opacity:.55;cursor:not-allowed}.ds-page:hover:not(:disabled){background:var(--dsw-alias-bg-layer-2)}.ds-page:active:not(:disabled){border-color:var(--dsw-alias-brand-primary)}.ds-page:focus-visible{outline:2px solid var(--dsw-alias-brand-primary);outline-offset:3px}" }
+  ],
+  "narrative": {
+    "northStar": "清晰分块的 Bento 卡片式 Token 观察台",
+    "overview": "微凹底布搭配独立 12px 圆角抬升卡片：页头控制卡、四宫格 KPI 卡片、两栏模型消耗与 Token 构成洞察卡、视图与筛选工作区卡、8 列主表格卡及卡片式右侧滑出详情/管理抽屉。",
+    "keyCharacteristics": ["浅色灰底白卡与暗色深底亮卡均有清晰区块分层。", "四宫格 KPI 卡 + 模型消耗分布与 Token 构成两栏洞察卡。", "语义色圆点状态胶囊、等宽模型标签、耗时/首字色条与 540px 卡片抽屉。", "严格区分已报告/未知/未确认，支持完整键盘操作与 inert 焦点管理。"],
+    "rules": [],
+    "dos": ["使用原生主题、系统字体与明确标签。", "让正常整齐的记录表领先，统计保持紧凑且辅助。", "保留未知数据与已经确认的零的差别。", "在删除前展示真实范围并要求二次确认。", "披露浏览器视觉与交互尚未验证的边界。"],
+    "donts": ["发明供应商费用、网络请求总数或历史回填结果。", "为营造丰富画面添加图表库、模拟记录或新视觉世界。", "将源码检测和纯函数测试称为 DOM 或截图验证。", "以模型流为代价同步等待日志磁盘写入。", "在窄屏把每个摘要数字都堆成独立整行。", "叠加旧样式、使用非法网格或强制普通搜索框独占桌面整行。"]
+  }
+}

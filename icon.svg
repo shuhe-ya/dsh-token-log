@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <title>Token log</title>
+  <desc>A compact request ledger with three measured token columns.</desc>
+  <path d="M11 6.5H23C25.2 6.5 27 8.3 27 10.5V28.5H11C8.8 28.5 7 26.7 7 24.5V10.5C7 8.3 8.8 6.5 11 6.5Z" stroke="#4389D6" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M11 6.5V28.5M15 11H23M15 15H21" stroke="#4389D6" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M15.5 24V21M19 24V18.5M22.5 24V20" stroke="#28A894" stroke-width="2.4" stroke-linecap="round"/>
+</svg>

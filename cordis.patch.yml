@@ -1,0 +1,8 @@
+- insert:
+    - id: local-token-log
+      name: '@local/dsh-token-log'
+      config:
+        directory: !!js dshHomePath('storages', 'local-token-log')
+        retentionDays: 90
+        maxPendingBytes: 1048576
+        syncIntervalMs: 1000
